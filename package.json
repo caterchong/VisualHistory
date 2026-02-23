@@ -1,0 +1,22 @@
+{
+  "name": "visual-history",
+  "version": "1.0.0",
+  "description": "看得见的历史 - 3D历史地形可视化软件",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o"
+  },
+  "keywords": [
+    "cesium",
+    "3d",
+    "history",
+    "china"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cesium": "^1.115.0"
+  },
+  "devDependencies": {}
+}
